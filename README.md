@@ -22,12 +22,12 @@ This project demonstrates a fully functional, lightweight **CI/CD pipeline** dep
   ```bash
   ssh username@your_vm_ip
 
-  Installed and started Nginx:
-  Bash
-
-sudo apt update
-sudo apt install nginx -y
-sudo systemctl start nginx
+  
+Installed and started Nginx:
+```bash
+ sudo apt update
+ sudo apt install nginx -y
+ sudo systemctl start nginx
 
 Verified accessibility by opening the VM's IP address in the Windows browser.
 
@@ -40,8 +40,8 @@ Verified accessibility by opening the VM's IP address in the Windows browser.
 3. Workflow Configuration (.github/workflows/deploy.yml)
 
 The workflow automatically listens for pushes to the main branch and deploys the files:
-name: Deploy Web Site to Local VM
 
+name: Deploy Web Site to Local VM
 on:
   push:
     branches: [ "main" ]
@@ -68,9 +68,3 @@ jobs:
     Verified that the changes automatically reflected on the Nginx web server via the runner.
 
     Successfully tested a git revert on the main branch to roll back changes instantly to a stable version upon simulated developer errors.
-
----
-
-قم بإنشاء ملف باسم `README.md` في جذع الريبو الخاص بك، وألصق هذا المحتوى فيه، ثم قم بعمل `commit` و `push`. 
-
-عندما تكون جاهزاً لتجربة مشروع **Django** بدلاً من ملف الـ HTML البسيط وكيفية إعداده على نفس البيئة،
